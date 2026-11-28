@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Salma Mrabet</h1>
-<h3 align="center">A Computer Science Engineering Student</h3>
+<h3 align="center">Software Engineer</h3>
 
 - 👨‍💻Portfolio [https://salma-mrabet.github.io/Portfolio/](https://salma-mrabet.github.io/Portfolio/)
 
